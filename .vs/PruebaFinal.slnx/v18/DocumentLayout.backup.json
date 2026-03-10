@@ -1,0 +1,159 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Miguel\\Desktop\\.net core\\PruebaFinal\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3D81DA41-BE0B-4E71-BF8F-5FC9641901AC}|PruebaFinal\\PruebaFinal.csproj|c:\\users\\miguel\\desktop\\.net core\\pruebafinal\\pruebafinal\\scripts\\banco.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{3D81DA41-BE0B-4E71-BF8F-5FC9641901AC}|PruebaFinal\\PruebaFinal.csproj|solutionrelative:pruebafinal\\scripts\\banco.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D81DA41-BE0B-4E71-BF8F-5FC9641901AC}|PruebaFinal\\PruebaFinal.csproj|c:\\users\\miguel\\desktop\\.net core\\pruebafinal\\pruebafinal\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D81DA41-BE0B-4E71-BF8F-5FC9641901AC}|PruebaFinal\\PruebaFinal.csproj|solutionrelative:pruebafinal\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D81DA41-BE0B-4E71-BF8F-5FC9641901AC}|PruebaFinal\\PruebaFinal.csproj|c:\\users\\miguel\\desktop\\.net core\\pruebafinal\\pruebafinal\\controllers\\bancocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D81DA41-BE0B-4E71-BF8F-5FC9641901AC}|PruebaFinal\\PruebaFinal.csproj|solutionrelative:pruebafinal\\controllers\\bancocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D81DA41-BE0B-4E71-BF8F-5FC9641901AC}|PruebaFinal\\PruebaFinal.csproj|c:\\users\\miguel\\desktop\\.net core\\pruebafinal\\pruebafinal\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D81DA41-BE0B-4E71-BF8F-5FC9641901AC}|PruebaFinal\\PruebaFinal.csproj|solutionrelative:pruebafinal\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D81DA41-BE0B-4E71-BF8F-5FC9641901AC}|PruebaFinal\\PruebaFinal.csproj|c:\\users\\miguel\\desktop\\.net core\\pruebafinal\\pruebafinal\\models\\cuentacliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D81DA41-BE0B-4E71-BF8F-5FC9641901AC}|PruebaFinal\\PruebaFinal.csproj|solutionrelative:pruebafinal\\models\\cuentacliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D81DA41-BE0B-4E71-BF8F-5FC9641901AC}|PruebaFinal\\PruebaFinal.csproj|c:\\users\\miguel\\desktop\\.net core\\pruebafinal\\pruebafinal\\models\\conexiondb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D81DA41-BE0B-4E71-BF8F-5FC9641901AC}|PruebaFinal\\PruebaFinal.csproj|solutionrelative:pruebafinal\\models\\conexiondb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D81DA41-BE0B-4E71-BF8F-5FC9641901AC}|PruebaFinal\\PruebaFinal.csproj|c:\\users\\miguel\\desktop\\.net core\\pruebafinal\\pruebafinal\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{3D81DA41-BE0B-4E71-BF8F-5FC9641901AC}|PruebaFinal\\PruebaFinal.csproj|solutionrelative:pruebafinal\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Miguel\\AppData\\Local\\Temp\\wcmvddrg..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Miguel\\AppData\\Local\\Temp\\wcmvddrg..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Miguel\\AppData\\Local\\Temp\\wcmvddrg..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|ResultFrame"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Miguel\\Desktop\\.net core\\PruebaFinal\\PruebaFinal\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "PruebaFinal\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Miguel\\Desktop\\.net core\\PruebaFinal\\PruebaFinal\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "PruebaFinal\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEUAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-10T19:08:25.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Banco.js",
+              "DocumentMoniker": "C:\\Users\\Miguel\\Desktop\\.net core\\PruebaFinal\\PruebaFinal\\Scripts\\Banco.js",
+              "RelativeDocumentMoniker": "PruebaFinal\\Scripts\\Banco.js",
+              "ToolTip": "C:\\Users\\Miguel\\Desktop\\.net core\\PruebaFinal\\PruebaFinal\\Scripts\\Banco.js",
+              "RelativeToolTip": "PruebaFinal\\Scripts\\Banco.js",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAADwAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-03-10T19:07:26.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CuentaCliente.cs",
+              "DocumentMoniker": "C:\\Users\\Miguel\\Desktop\\.net core\\PruebaFinal\\PruebaFinal\\Models\\CuentaCliente.cs",
+              "RelativeDocumentMoniker": "PruebaFinal\\Models\\CuentaCliente.cs",
+              "ToolTip": "C:\\Users\\Miguel\\Desktop\\.net core\\PruebaFinal\\PruebaFinal\\Models\\CuentaCliente.cs",
+              "RelativeToolTip": "PruebaFinal\\Models\\CuentaCliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T18:56:52.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\Miguel\\Desktop\\.net core\\PruebaFinal\\PruebaFinal\\Models\\Cliente.cs",
+              "RelativeDocumentMoniker": "PruebaFinal\\Models\\Cliente.cs",
+              "ToolTip": "C:\\Users\\Miguel\\Desktop\\.net core\\PruebaFinal\\PruebaFinal\\Models\\Cliente.cs",
+              "RelativeToolTip": "PruebaFinal\\Models\\Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T18:46:25.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BancoController.cs",
+              "DocumentMoniker": "C:\\Users\\Miguel\\Desktop\\.net core\\PruebaFinal\\PruebaFinal\\Controllers\\BancoController.cs",
+              "RelativeDocumentMoniker": "PruebaFinal\\Controllers\\BancoController.cs",
+              "ToolTip": "C:\\Users\\Miguel\\Desktop\\.net core\\PruebaFinal\\PruebaFinal\\Controllers\\BancoController.cs",
+              "RelativeToolTip": "PruebaFinal\\Controllers\\BancoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T18:38:39.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ConexionDb.cs",
+              "DocumentMoniker": "C:\\Users\\Miguel\\Desktop\\.net core\\PruebaFinal\\PruebaFinal\\Models\\ConexionDb.cs",
+              "RelativeDocumentMoniker": "PruebaFinal\\Models\\ConexionDb.cs",
+              "ToolTip": "C:\\Users\\Miguel\\Desktop\\.net core\\PruebaFinal\\PruebaFinal\\Models\\ConexionDb.cs",
+              "RelativeToolTip": "PruebaFinal\\Models\\ConexionDb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T18:37:08.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\Miguel\\Desktop\\.net core\\PruebaFinal\\PruebaFinal\\Web.config",
+              "RelativeDocumentMoniker": "PruebaFinal\\Web.config",
+              "ToolTip": "C:\\Users\\Miguel\\Desktop\\.net core\\PruebaFinal\\PruebaFinal\\Web.config",
+              "RelativeToolTip": "PruebaFinal\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-03-10T18:36:17.566Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SQLQuery1.sql ",
+              "DocumentMoniker": "C:\\Users\\Miguel\\AppData\\Local\\Temp\\wcmvddrg..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\wcmvddrg..sql",
+              "ToolTip": "SQLQuery1.sql *",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-03-10T18:33:30.192Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+﻿@{
+    ViewBag.Title = "Home Page";
+}
+
+<main class="container">
+    <div class="row">
+        <div class="border col">
+            <div class="d-flex flex-column ">
+                <input id="inputBuscar" placeholder="Ingrese el numero de identificacion del cliente" />
+                <button class="m-2" id="idBuscarCliente">Buscar</button>
+            </div>
+            <div>
+                <p id="nombrEncontrado"></p>
+                <p id="cuentaEncontrada"></p>
+                <p id="SaldoEncontrado"></p>
+            </div>
+
+            <h5>Movimientos</h5>
+
+            <table class="table table-bordered">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Tipo</th>
+                        <th>Monto</th>
+                        <th>Saldo anterior</th>
+                        <th>Saldo nuevo</th>
+                        <th>Descripcion</th>
+                    </tr>
+                </thead>
+                <tbody id="tablaMovimientos"></tbody>
+            </table>
+        </div>
+        <div class="col-md-5">
+            <div class="card shadow-sm p-3">
+
+                <h5 class="mb-3">Realizar movimiento</h5>
+
+                <div class="mb-3">
+                    <label class="form-label">Identificacion cliente</label>
+                    <input id="idClienteTransaccion"  disabled class="form-control" placeholder="Ingrese identificacion">
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Tipo de movimiento</label>
+                    <select class="form-select" id="seleccion">
+                        <option selected disabled>Selecciona el tipo</option>
+                        <option value="C">Deposito</option>
+                        <option value="D">Retiro</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Monto</label>
+                    <input id="monto" class="form-control" placeholder="Monto" type="number">
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Descripcion</label>
+                    <textarea id="descripcion" class="form-control" rows="3"></textarea>
+                </div>
+
+                <button id="movimiento" class="btn btn-primary w-100">
+                    Realizar movimiento
+                </button>
+
+            </div>
+        </div>
+    </div>
+</main>
+
+<script src="~/Scripts/jquery-3.7.0.min.js"></script>
+<script src="~/Scripts/Banco.js"></script>
